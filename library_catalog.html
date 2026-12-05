@@ -200,7 +200,7 @@
       <span><b>3,461</b> titles on file</span>
       <span><b>3,773</b> physical copies</span>
       <span>Sourced from RAS Hub Library records</span>
-      <span>Updated <b>25 November 2026</b></span>
+      <span>Updated <b>5 December 2026</b></span>
     </div>
   </div>
 </div>
@@ -219,8 +219,8 @@
     </div>
     <div class="stat-tile">
       <div class="label">Currently Available</div>
-      <div class="value">3,756 <span class="unit">/ 3,773</span></div>
-      <div class="sub">99% — 17 checked out right now</div>
+      <div class="value">3,752 <span class="unit">/ 3,773</span></div>
+      <div class="sub">99% — 21 checked out right now</div>
     </div>
     <div class="stat-tile">
       <div class="label">Distinct Authors</div>
@@ -249,11 +249,11 @@
       <div class="stat-tile">
         <div class="label">Avg. Return Time</div>
         <div class="value">11.0 <span class="unit">days</span></div>
-        <div class="sub">Across 125 books returned so far</div>
+        <div class="sub">Across 136 books returned so far</div>
       </div>
       <div class="stat-tile">
         <div class="label">Checkouts On File</div>
-        <div class="value">142</div>
+        <div class="value">157</div>
         <div class="sub">Since the checkout system went live mid-September</div>
       </div>
     </div>
@@ -272,11 +272,11 @@
         </div>
         <div class="insight-item">
           <div class="insight-stat">2.9&times;</div>
-          <div class="insight-body"><strong>Engagement is accelerating.</strong> Checkouts nearly tripled from September to October, and November is on pace to continue that climb — a real, growing pattern rather than a one-time bump.</div>
+          <div class="insight-body"><strong>Engagement took off this term.</strong> Checkouts nearly tripled from September to October (25 to 72); November followed with 50, December has 10 so far.</div>
         </div>
         <div class="insight-item">
           <div class="insight-stat">0 lost</div>
-          <div class="insight-body"><strong>The checkout system runs smoothly.</strong> 125 of 142 books already returned, 0 lost, and an average turnaround of 11.0 days — the operational side is working well as usage grows.</div>
+          <div class="insight-body"><strong>The checkout system runs smoothly.</strong> 136 of 157 books already returned, 0 lost, and an average turnaround of 11.0 days — the operational side is working well as usage grows.</div>
         </div>
         <div class="insight-item">
           <div class="insight-stat">2026-27</div>
@@ -289,7 +289,7 @@
       <h3>Checkouts by department</h3>
       <div class="chart-sub">Where this term's borrowing has come from so far</div>
       <div class="chart-body" id="usageDeptChart"></div>
-      <div class="data-note">22 books are currently checked out; most are still within their loan window, with a handful due for a friendly return reminder.</div>
+      <div class="data-note">21 books are currently checked out; 5 are past the due date and due a friendly return reminder.</div>
     </div>
   </section>
 
@@ -379,9 +379,9 @@
 </div>
 
 <script>
-const USAGE_TREND = [["Sep", 25], ["Oct", 72], ["Nov*", 45]];
+const USAGE_TREND = [["Sep", 25], ["Oct", 72], ["Nov", 50], ["Dec*", 10]];
 
-const USAGE_DEPTS = [{label: "High Elementary", n: 106, color: "var(--dew-3)"}, {label: "Middle School", n: 19, color: "var(--dew-2)"}, {label: "Administration", n: 11, color: "var(--dew-4)"}, {label: "High School", n: 5, color: "var(--dew-1)"}, {label: "Lower Elementary", n: 1, color: "var(--dew-6)"}];
+const USAGE_DEPTS = [{label: "High Elementary", n: 119, color: "var(--dew-3)"}, {label: "Middle School", n: 19, color: "var(--dew-2)"}, {label: "Administration", n: 11, color: "var(--dew-4)"}, {label: "High School", n: 7, color: "var(--dew-1)"}, {label: "Lower Elementary", n: 1, color: "var(--dew-6)"}];
 
 // ---- Usage trend (line/area SVG) ----
 (function () {
